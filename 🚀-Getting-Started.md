@@ -14,7 +14,7 @@ The project is a game modification distributed as a BepInEx 5 plugin.
 * **The server has a CLI interface and an administration system**: banning and kicking players, clearing cars and drops, and reloading configs. See the [Server section](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server).
 * Ability to run a Mirror server that provides the client with a server list and server states. See the [Server section](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server).
 * **You can create custom tracks for online races and zones for Cops vs Bandits.**
-  The original so-called events, meaning tracks and zones, were fully lost because they were loaded from the server and are not stored in the game client. Therefore, loading custom events is required for these modes to work. The current release includes only a few events as templates for creating your own. See the Event creation section.
+  The original so-called events, meaning tracks and zones, were fully lost because they were loaded from the server and are not stored in the game client. Therefore, loading custom events is required for these modes to work. The current release includes only a few events as templates for creating your own. See the [Online Events](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-Online-Events) section.
 * The mod uses LegacyUIFramework, a custom framework for creating draggable windows and styled UI elements.
 * All mod UI elements support localization and react to language changes in the game settings.
 * The mod has a notification system for new updates.
