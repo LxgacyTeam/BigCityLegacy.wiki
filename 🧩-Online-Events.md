@@ -6,11 +6,11 @@ For that reason, the mod implements a mechanism for loading a custom event datab
 
 By default, events are loaded by the server from `BigCityLegacy/Events.json`. See the [file template](https://github.com/LxgacyTeam/BigCityLegacy/blob/main/config_example/Events.json).
 
-At the moment, the mod only ships with a few ready-made events as templates for creating new ones. A larger database is planned soon and will be distributed together with the mod so the experience for regular players is as pleasant as possible. If you want to help create events and submit your work, send it to the corresponding topic in the Discussions section.
+At the moment, the mod only ships with a few ready-made events as templates for creating new ones.
 
 # Online races: creating tracks
 
-Creating an online race means creating its track by placing checkpoints on the map. Point coordinates on the map can be obtained with Point Tool v2. See the relevant section.
+Creating an online race means creating its track by placing checkpoints on the map. Point coordinates on the map can be obtained with Point Tool v2. See the [relevant section](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-Online-Events#point-tool-v2).
 
 **A race template in the database looks like this:**
 
