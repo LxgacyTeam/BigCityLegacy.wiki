@@ -7,12 +7,12 @@ The project is a game modification distributed as a BepInEx 5 plugin.
 # Features and capabilities in detail
 
 * **The mod removes the game's mandatory dependency on online servers** and provides full offline mode functionality.
-* **The mod allows you to launch the game in server mode** and **connect to it easily through a separate menu**. The server has several modes, flexible configuration, and administration through an interactive CLI interface. See the Server section for details.
+* **The mod allows you to launch the game in server mode** and **connect to it easily through a separate menu**. The server has several modes, flexible configuration, and administration through an interactive CLI interface. See the [Server section](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server) for details.
 * **The server supports all main game modes**: FreeRoam, RP, Race, and Cops vs Bandits.
   *Online Parkour is planned for restoration in future releases and is not currently supported.*
 * **The server has a full headless mode**, does not require graphics to run, and can work in a Windows or Linux console.
-* **The server has a CLI interface and an administration system**: banning and kicking players, clearing cars and drops, and reloading configs. See the Server section.
-* Ability to run a Mirror server that provides the client with a server list and server states. See the Server section.
+* **The server has a CLI interface and an administration system**: banning and kicking players, clearing cars and drops, and reloading configs. See the [Server section](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server).
+* Ability to run a Mirror server that provides the client with a server list and server states. See the [Server section](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server).
 * **You can create custom tracks for online races and zones for Cops vs Bandits.**
   The original so-called events, meaning tracks and zones, were fully lost because they were loaded from the server and are not stored in the game client. Therefore, loading custom events is required for these modes to work. The current release includes only a few events as templates for creating your own. See the Event creation section.
 * The mod uses LegacyUIFramework, a custom framework for creating draggable windows and styled UI elements.
