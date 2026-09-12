@@ -1,5 +1,7 @@
 # Online events
 
+![Events preview](https://github.com/LxgacyTeam/BigCityLegacy/blob/main/docs/img/Events.png?raw=true)
+
 **Online events** are periodically launched events on servers running `Race`, `CS`, or `CS_Sur` modes. Depending on the mode, they are either race tracks or locations for Cops vs Bandits shootouts. Their database is loaded by the game client from the server, and the game itself does not store prebuilt tracks and locations. Because of this, the original tracks and locations were lost permanently.
 
 For that reason, the mod implements a mechanism for loading a custom event database from a JSON file. This makes it possible to create events manually.
