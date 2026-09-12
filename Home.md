@@ -1,3 +1,5 @@
+**[See English section](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english)**
+
 
 # 📚 Документация на Русском
 
