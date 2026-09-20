@@ -64,7 +64,7 @@
 
 ## 🛠 For developers
 - [LegacyUIFramework](https://github.com/[LxgacyTeam/LegacyUIFramework](https://github.com/LxgacyTeam/LegacyUIFramework))
-- [Helpers]()
+- [Helpers](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Helpers)
   - [LegacyHelpers](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Helpers)
   - [LegacyCommandLine.HasArg](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Helpers#legacycommandlinehasargstring-arg)
   - [NativeErrorDialog](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Helpers#nativeerrordialog)
