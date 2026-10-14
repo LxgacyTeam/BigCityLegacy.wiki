@@ -1,5 +1,6 @@
-**[See English section](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english)**
+## [See English section](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english) | [请参阅中文部分](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english)
 
+---
 
 # 📚 Документация на Русском
 
@@ -66,7 +67,7 @@
 - [Point Tool v2](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-Online-Events#point-tool-v2)
 
 ## 🛠 For developers
-- [LegacyUIFramework](https://github.com/[LxgacyTeam/LegacyUIFramework](https://github.com/LxgacyTeam/LegacyUIFramework))
+- [LegacyUIFramework](https://github.com/LxgacyTeam/LegacyUIFramework)
 - [Helpers]()
   - [LegacyHelpers](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Helpers)
   - [LegacyCommandLine.HasArg](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Helpers#legacycommandlinehasargstring-arg)
@@ -74,3 +75,42 @@
 - [LegacyLocalizer](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacyLocalizer)
 - [LegacyPatchManager](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacyPatchManager)
 - [LegacySettingsMenuHelper](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacySettingsMenuHelper)
+
+
+---
+
+
+# 📚 英文文档
+
+## 🚀 描述和入门指南
+- [描述](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-%E6%8F%8F%E8%BF%B0%E5%92%8C%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97#%E6%A6%82%E8%A7%88)
+- [功能与能力详解](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-%E6%8F%8F%E8%BF%B0%E5%92%8C%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97#%E5%8A%9F%E8%83%BD%E4%B8%8E%E8%83%BD%E5%8A%9B%E8%AF%A6%E8%A7%A3)
+- [启动参数](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-%E6%8F%8F%E8%BF%B0%E5%92%8C%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97#%E5%90%AF%E5%8A%A8%E5%8F%82%E6%95%B0)
+  - [客户端参数](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-%E6%8F%8F%E8%BF%B0%E5%92%8C%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97#%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%8F%82%E6%95%B0)
+  - [服务器参数](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-%E6%8F%8F%E8%BF%B0%E5%92%8C%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97#%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%8F%82%E6%95%B0)
+- [兼容模式](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-%E6%8F%8F%E8%BF%B0%E5%92%8C%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97#%E8%BF%9E%E6%8E%A5%E6%9C%8D%E5%8A%A1%E5%99%A8)
+- [连接服务器](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9A%80-Getting-Started#connecting-to-a-server)
+
+## 🛜 服务器
+- [架构和配置](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8)
+  - [游戏服务器（Game Server](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E6%B8%B8%E6%88%8F%E6%9C%8D%E5%8A%A1%E5%99%A8game-server)
+  - [Mirror 服务器](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#mirror-%E6%9C%8D%E5%8A%A1%E5%99%A8)
+- [管理与 CLI](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E7%AE%A1%E7%90%86%E4%B8%8E-cli)
+  - [PlayerID](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#playerid)
+  - [封禁系统](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E5%B0%81%E7%A6%81%E7%B3%BB%E7%BB%9F)
+
+## 🧩 在线活动
+- [描述和架构](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-%E5%9C%A8%E7%BA%BF%E6%B4%BB%E5%8A%A8)
+- [在线竞速：创建赛道](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-%E5%9C%A8%E7%BA%BF%E6%B4%BB%E5%8A%A8#%E5%9C%A8%E7%BA%BF%E7%AB%9E%E9%80%9F%E5%88%9B%E5%BB%BA%E8%B5%9B%E9%81%93)
+- [警匪对抗：创建场地](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-%E5%9C%A8%E7%BA%BF%E6%B4%BB%E5%8A%A8#%E8%AD%A6%E5%8C%AA%E5%AF%B9%E6%8A%97%E5%88%9B%E5%BB%BA%E5%9C%BA%E5%9C%B0)
+- [Point Tool v2](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-%E5%9C%A8%E7%BA%BF%E6%B4%BB%E5%8A%A8#point-tool-v2)
+
+## 🛠 面向开发者
+- [LegacyUIFramework](https://github.com/LxgacyTeam/LegacyUIFramework/blob/main/docs/README_ZH.md)
+- [Helpers]()
+  - [LegacyHelpers](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyHelpers#legacyhelpers)
+  - [LegacyCommandLine.HasArg](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyHelpers#legacycommandlinehasargstring-arg)
+  - [NativeErrorDialog](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyHelpers#nativeerrordialog)
+- [LegacyLocalizer](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyLocalizer)
+- [LegacyPatchManager](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyPatchManager)
+- [LegacySettingsMenuHelper](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacySettingsMenuHelper)
