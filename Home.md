@@ -1,4 +1,4 @@
-## [See English section](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english) | [请参阅中文部分](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english)
+## [See English section](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-documentation-on-english) | [请参阅中文部分](https://github.com/LxgacyTeam/BigCityLegacy/wiki#-%E8%8B%B1%E6%96%87%E6%96%87%E6%A1%A3)
 
 ---
 
