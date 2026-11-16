@@ -16,6 +16,9 @@
 - [Администрирование и CLI интерфейс](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-cli-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81)
   - [PlayerID](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80#playerid)
   - [Система банов](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%B1%D0%B0%D0%BD%D0%BE%D0%B2)
+- [Логирование и диагностика](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D0%BB%D0%BE%D0%B3%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0)
+- [Проверка плагинов и версии BCL](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2-%D0%B8-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B8-bcl)
+- [Сообщения игрокам](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80#%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D0%B3%D1%80%D0%BE%D0%BA%D0%B0%D0%BC)
 
 ## 🧩 Онлайн Ивенты
 - [Описание и архитектура](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-%D0%9E%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%98%D0%B2%D0%B5%D0%BD%D1%82%D1%8B#%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%B8%D0%B2%D0%B5%D0%BD%D1%82%D1%8B)
@@ -32,6 +35,9 @@
 - [LegacyLocalizer](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%D0%94%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2:-LegacyLocalizer)
 - [LegacyPatchManager](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%D0%94%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2:-LegacyPatchManager)
 - [LegacySettingsMenuHelper](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%D0%94%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2:-LegacySettingsMenuHelper)
+- [API активации плагинов](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%D0%94%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2:-API-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%B0%D1%86%D0%B8%D0%B8-%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2)
+- [LegacyDialogs](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%D0%94%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2:-LegacyDialogs)
+- [LegacyAlerts](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%D0%94%D0%BB%D1%8F-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%BE%D0%B2:-LegacyAlerts)
 
 
 ---
@@ -55,6 +61,9 @@
 - [Administration and CLI interface](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server#administration-and-cli-interface)
   - [PlayerID](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server#playerid)
   - [Ban system](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server#ban-system)
+- [Logging and diagnostics](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server#logging-and-diagnostics)
+- [Plugin admission and BCL version](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server#plugin-admission-and-bcl-version)
+- [Player alerts](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-Server#player-alerts)
 
 ## 🧩 Online Events
 - [Overview and architecture](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-Online-Events)
@@ -71,6 +80,9 @@
 - [LegacyLocalizer](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacyLocalizer)
 - [LegacyPatchManager](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacyPatchManager)
 - [LegacySettingsMenuHelper](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacySettingsMenuHelper)
+- [Plugin activation API](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-Plugin-activation-API)
+- [LegacyDialogs](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacyDialogs)
+- [LegacyAlerts](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-For-developers:-LegacyAlerts)
 
 
 ---
@@ -94,6 +106,9 @@
 - [管理与 CLI](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E7%AE%A1%E7%90%86%E4%B8%8E-cli)
   - [PlayerID](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#playerid)
   - [封禁系统](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E5%B0%81%E7%A6%81%E7%B3%BB%E7%BB%9F)
+- [日志与诊断](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E6%97%A5%E5%BF%97%E4%B8%8E%E8%AF%8A%E6%96%AD)
+- [插件准入与 BCL 版本](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E6%8F%92%E4%BB%B6%E5%87%86%E5%85%A5%E4%B8%8E-bcl-%E7%89%88%E6%9C%AC)
+- [玩家提示](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%9C-%E6%9C%8D%E5%8A%A1%E5%99%A8#%E7%8E%A9%E5%AE%B6%E6%8F%90%E7%A4%BA)
 
 ## 🧩 在线活动
 - [描述和架构](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%A7%A9-%E5%9C%A8%E7%BA%BF%E6%B4%BB%E5%8A%A8)
@@ -110,3 +125,6 @@
 - [LegacyLocalizer](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyLocalizer)
 - [LegacyPatchManager](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyPatchManager)
 - [LegacySettingsMenuHelper](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacySettingsMenuHelper)
+- [插件激活 API](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-%E6%8F%92%E4%BB%B6%E6%BF%80%E6%B4%BB-API)
+- [LegacyDialogs](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyDialogs)
+- [LegacyAlerts](https://github.com/LxgacyTeam/BigCityLegacy/wiki/%F0%9F%9B%A0-%E9%9D%A2%E5%90%91%E5%BC%80%E5%8F%91%E8%80%85-%E2%80%90-LegacyAlerts)
