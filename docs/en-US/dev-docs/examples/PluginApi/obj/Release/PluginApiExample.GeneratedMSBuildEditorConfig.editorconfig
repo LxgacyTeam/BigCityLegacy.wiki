@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = PluginApiExample
+build_property.ProjectDir = R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

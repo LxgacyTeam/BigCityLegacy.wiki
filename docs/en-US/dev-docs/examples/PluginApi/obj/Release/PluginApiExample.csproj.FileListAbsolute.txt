@@ -1,0 +1,10 @@
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\bin\Release\BCL.PluginApiExample.dll
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\bin\Release\BCL.PluginApiExample.pdb
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\PluginApiExample.csproj.AssemblyReference.cache
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\PluginApiExample.GeneratedMSBuildEditorConfig.editorconfig
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\PluginApiExample.AssemblyInfoInputs.cache
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\PluginApiExample.AssemblyInfo.cs
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\PluginApiExample.csproj.CoreCompileInputs.cache
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\PluginApiExample.sourcelink.json
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\BCL.PluginApiExample.dll
+R:\BigCityLegacy\BigCityLegacy\docs\en-US\dev-docs\examples\PluginApi\obj\Release\BCL.PluginApiExample.pdb
